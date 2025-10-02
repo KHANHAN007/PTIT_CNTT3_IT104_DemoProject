@@ -1,0 +1,87 @@
+/* Project Management App Styles */
+.ant-layout {
+  min-height: 100vh;
+}
+
+.ant-layout-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.ant-table-thead > tr > th {
+  background-color: #fafafa;
+  font-weight: 600;
+}
+
+.ant-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.ant-btn {
+  border-radius: 6px;
+}
+
+.ant-input {
+  border-radius: 6px;
+}
+
+.ant-select .ant-select-selector {
+  border-radius: 6px;
+}
+
+/* Status badge colors */
+.status-todo {
+  background-color: #1890ff;
+  color: white;
+}
+
+.status-in-progress {
+  background-color: #fa8c16;
+  color: white;
+}
+
+.status-pending {
+  background-color: #ff4d4f;
+  color: white;
+}
+
+.status-done {
+  background-color: #52c41a;
+  color: white;
+}
+
+/* Priority colors */
+.priority-high {
+  color: #ff4d4f;
+}
+
+.priority-medium {
+  color: #fa8c16;
+}
+
+.priority-low {
+  color: #52c41a;
+}
+
+/* Custom spacing */
+.mb-16 {
+  margin-bottom: 16px;
+}
+
+.mt-16 {
+  margin-top: 16px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .ant-layout-header {
+    padding: 0 16px;
+  }
+  
+  .ant-layout-content {
+    padding: 16px;
+  }
+}

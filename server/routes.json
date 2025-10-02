@@ -1,0 +1,8 @@
+{
+  "/api/*": "/$1",
+  "/auth/login": "/users",
+  "/auth/register": "/users",
+  "/projects/:id/tasks": "/tasks?projectId=:id",
+  "/projects/:id/members": "/members?projectId=:id",
+  "/users/:id/tasks": "/tasks?assigneeId=:id"
+}
